@@ -9,7 +9,7 @@ You can download these personal notes using the link below. To create your own n
 
 ## Notes
 
-| [<img src="docs/theme/front.png" alt="front.png" height="256">](dist/Learning.pdf) |
+| [<img src="docs/theme/front.png" alt="front.png" height="256">](https://raw.githubusercontent.com/robertovicario/Learning/main/dist/Learning.pdf) |
 | :-: |
 | **[PDF]** |
 
@@ -23,6 +23,7 @@ You can download these personal notes using the link below. To create your own n
 > @software{John_Learning,
 >     author = {John, Doe},
 >     title = {{Learning}},
+>     url = {https://github.com/robertovicario/Learning},
 >     version = {1.0.0}
 > }
 > ```
