@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+{% for author in authors %}
+    - family-names: {{ author.family_names | tojson }}
+      given-names: {{ author.given_names | tojson }}
+{% if author.affiliation | default(none) %}
+      affiliation: {{ author.affiliation | tojson }}
+{% endif %}
+{% if author.orcid | default(none) %}
+      orcid: {{ author.orcid | tojson }}
+{% endif %}
+{% endfor %}
+title: {{ title | tojson }}
+{% if version | default(none) %}
+version: {{ version | tojson }}
+{% endif %}
+{% if doi | default(none) %}
+doi: {{ doi | tojson }}
+{% endif %}
+{% if date | default(none) %}
+date-released: {{ date }}
+{% endif %}
+{% if repository | default(none) %}
+url: {{ repository | tojson }}
+{% endif %}

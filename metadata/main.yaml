@@ -1,0 +1,45 @@
+version: "1.0.0"
+
+university: "University of Example"
+department: "Department of Example Studies"
+faculty: "Computer Science"
+degree:
+    full: "Doctor of Philosophy"
+    abbreviation: "Ph.D."
+    field: "Machine Learning"
+
+title: "Learning"
+subtitle: "Ph.D. in Computer Science @ University of Example"
+authors:
+    - role: "Owner"
+      family_names: "John"
+      given_names: "Doe"
+      full_name: "John Doe"
+      affiliation: "University of Example"
+      orcid: null
+year: "2027"                # YYYY
+academic_year: "2026-2027"  # YYYY-YYYY
+date: null                  # YYYY-MM-DD
+keywords:
+    - "Machine Learning"
+url: "https://raw.githubusercontent.com/robertovicario/Learning/main/dist/Learning.pdf"
+location: "Example City, Country"
+
+abstract: "..."
+toc:
+    - null
+
+colors:
+    titlepage-color: "FFFFFF"
+    titlepage-text-color: "000000"
+    titlepage-rule-color: "8244FF"
+    colorlinks: true
+    linkcolor: "blue"
+    urlcolor: "blue"
+
+repository: "https://github.com/robertovicario/Learning"
+license:
+    full: "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International"
+    abbreviation: "CC-BY-NC-SA-4.0"
+    url: "https://creativecommons.org/licenses/by-nc-sa/4.0"
+publisher: null

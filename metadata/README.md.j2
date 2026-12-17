@@ -1,0 +1,32 @@
+| <img src="docs/theme/logo.svg" width="128"> |
+| :-: |
+
+# {{ title }}
+
+## Overview
+
+You can download these personal notes using the link below. To create your own notes, simply fork this repository and start editing using markdown.
+
+## Notes
+
+| [<img src="docs/theme/front.png" alt="front.png" height="256">](dist/{{ pdf_filename | urlencode }}) |
+| :-: |
+| **[PDF]** |
+
+## Credits
+
+> [!WARNING]
+>
+> Please use this work responsibly. It was published by {{ authors[0].full_name }}. If you use or reference this repository, please cite it as follows:
+>
+> ```bibtex
+> {{ bibtex | trim | replace('\n', '\n> ') }}
+> ```
+
+## License
+
+{% if license %}
+This project is distributed under the [{{ license.full }}]({{ license.url }}) license. You can find the complete text of the license in the project repository.
+{% else %}
+No license has been specified.
+{% endif %}

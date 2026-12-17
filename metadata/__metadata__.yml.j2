@@ -1,0 +1,51 @@
+documentclass: article
+{% set language = languages | default([], true) | first | default({}, true) %}
+lang: {{ language.code | default("en", true) | tojson }}
+title: {{ title | tojson }}
+{% if subtitle | default(none) %}
+subtitle: {{ subtitle | tojson }}
+{% endif %}
+{% set names = authors | default([], true) | selectattr("full_name", "defined") | map(attribute="full_name") | select | list %}
+{% if names %}
+author: {{ names | tojson }}
+{% endif %}
+{% if academic_year | default(none) %}
+date: {{ academic_year | string | tojson }}
+{% endif %}
+{% set tags = keywords | default([], true) | select | list %}
+{% if tags %}
+keywords: {{ tags | tojson }}
+{% endif %}
+{% if abstract | default(none) and abstract != "..." %}
+abstract: {{ abstract | tojson }}
+{% endif %}
+
+titlepage: {{ titlepage | default("false") }}
+titlepage-color: {{ colors["titlepage-color"] | tojson }}
+titlepage-text-color: {{ colors["titlepage-text-color"] | tojson }}
+titlepage-rule-color: {{ colors["titlepage-rule-color"] | tojson }}
+toc: true
+toc-own-page: true
+numbersections: true
+colorlinks: {{ colors.colorlinks | tojson }}
+linkcolor: {{ colors.linkcolor | tojson }}
+urlcolor: {{ colors.urlcolor | tojson }}
+
+header-includes:
+    - |
+        ```{=latex}
+        \makeatletter
+        \@ifundefined{c@none}{\newcounter{none}}{}
+        \makeatother
+        \usepackage{tcolorbox}
+        \newtcolorbox{info-box}{colback=cyan!5!white,arc=0pt,outer arc=0pt,colframe=cyan!60!black}
+        \newtcolorbox{example-box}{colback=green!5!white,arc=0pt,outer arc=0pt,colframe=green!60!black}
+        \newtcolorbox{warning-box}{colback=orange!5!white,arc=0pt,outer arc=0pt,colframe=orange!80!black}
+        \newtcolorbox{error-box}{colback=red!5!white,arc=0pt,outer arc=0pt,colframe=red!75!black}
+        ```
+
+pandoc-latex-environment:
+    info-box: [info]
+    example-box: [example]
+    warning-box: [warning]
+    error-box: [error]

@@ -1,15 +1,15 @@
----
 documentclass: article
 lang: "en"
-title: "Properties of Expanding Universes"
-subtitle: "PhD Thesis @ University of Cambridge"
-author: "Stephen Hawking"
-date: "1965/1966"
+title: "Learning"
+subtitle: "Ph.D. in Computer Science @ University of Example"
+author: ["John Doe"]
+date: "2026-2027"
+keywords: ["Machine Learning"]
 
 titlepage: false
 titlepage-color: "FFFFFF"
 titlepage-text-color: "000000"
-titlepage-rule-color: "FF0000"
+titlepage-rule-color: "8244FF"
 toc: true
 toc-own-page: true
 numbersections: true
@@ -19,15 +19,19 @@ urlcolor: "blue"
 
 header-includes:
     - |
-      ```{=latex}
-      \usepackage{tcolorbox}
-      \newtcolorbox{info-box}{colback=cyan!5!white,arc=0pt,outer arc=0pt,colframe=cyan!60!black}
-      \newtcolorbox{warning-box}{colback=orange!5!white,arc=0pt,outer arc=0pt,colframe=orange!80!black}
-      \newtcolorbox{error-box}{colback=red!5!white,arc=0pt,outer arc=0pt,colframe=red!75!black}
-      ```
+        ```{=latex}
+        \makeatletter
+        \@ifundefined{c@none}{\newcounter{none}}{}
+        \makeatother
+        \usepackage{tcolorbox}
+        \newtcolorbox{info-box}{colback=cyan!5!white,arc=0pt,outer arc=0pt,colframe=cyan!60!black}
+        \newtcolorbox{example-box}{colback=green!5!white,arc=0pt,outer arc=0pt,colframe=green!60!black}
+        \newtcolorbox{warning-box}{colback=orange!5!white,arc=0pt,outer arc=0pt,colframe=orange!80!black}
+        \newtcolorbox{error-box}{colback=red!5!white,arc=0pt,outer arc=0pt,colframe=red!75!black}
+        ```
 
 pandoc-latex-environment:
     info-box: [info]
+    example-box: [example]
     warning-box: [warning]
     error-box: [error]
----
